@@ -1,0 +1,21 @@
+Priya Pallavi
+Full-Stack Developer
+
+Email: pallavipriya9304@gmail.com
+Mobile: +91 9304001723
+LinkedIn: http://www.linkedin.com/in/priya1411
+GitHub: https://github.com/Priya9304
+
+--------------------------------------------------
+
+SKILLS
+Languages: C++, C, JAVA, HTML, CSS, TailwindCSS, JS, NodeJs, ReactJs
+Tools: MS SQL Server, VS Code, Github, Git, Mongo DB
+Soft Skills: Team Player, Project Management, Adaptability
+
+PROJECTS
+- Service-Provider Directory | MongoDB, ExpressJS, ReactJS, NodeJS
+- Trie-Based Auto-Suggestion System | C++, HTML, Tailwindcss, XAMPP
+- Anti-Counterfeit System | Html, Tailwindcss, JS, PHP, MySQL
+
+[Please replace this file with your actual PDF Resume!]
